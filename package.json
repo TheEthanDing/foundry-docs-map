@@ -1,0 +1,12 @@
+{
+  "name": "foundry-docs-complexity-map",
+  "version": "1.0.0",
+  "description": "Interactive canvas graph of Palantir Foundry's documentation, mapped by page length / complexity.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
